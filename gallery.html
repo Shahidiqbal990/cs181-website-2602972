@@ -28,7 +28,15 @@
     <main id="main-content">
         <section class="page-hero menu-hero"><div class="container page-hero-content"><p class="eyebrow">Made for your cravings</p><h1>Something tasty<br><span class="text-accent">is waiting.</span></h1><p>Search the menu or choose a category to find your next favourite.</p></div></section>
         <section class="menu-section section-pad container" id="menu" aria-labelledby="menu-heading">
-            <div class="menu-heading-row"><div class="section-heading"><p class="eyebrow">The good stuff</p><h2 id="menu-heading">Explore our menu</h2></div><p class="menu-summary" id="menu-summary">Loading our menu…</p></div>
+            <div class="menu-heading-row"><div class="filter-control">
+    <label for="sort-control">Sort by price</label>
+    <select id="sort-control">
+        <option value="default">Recommended</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Name: A to Z</option>
+    </select>
+</div><div class="section-heading"><p class="eyebrow">The good stuff</p><h2 id="menu-heading">Explore our menu</h2></div><p class="menu-summary" id="menu-summary">Loading our menu…</p></div>
             <div class="menu-controls">
                 <div class="search-control"><label for="food-search">Search food</label><input type="search" id="food-search" name="search" placeholder="Try burger, pizza, biryani…"></div>
                 <div class="filter-control"><label for="category-filter">Category</label><select id="category-filter" name="category"><option value="all">All categories</option></select></div>

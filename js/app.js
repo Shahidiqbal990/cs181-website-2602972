@@ -78,8 +78,9 @@ updateConnectionStatus();
 const menuGrid = document.querySelector("#menu-grid");
 const foodSearch = document.querySelector("#food-search");
 const categoryFilter = document.querySelector("#category-filter");
-const menuStatus = document.querySelector("#menu-status");
 const menuSummary = document.querySelector("#menu-summary");
+const menuStatus = document.querySelector("#menu-status")
+const sortControl = document.querySelector("#sort-control");
 
 let foodItems = [];
 
@@ -147,6 +148,7 @@ const renderFoodItems = (items) => {
     }
 };
 
+
 const filterFoodItems = () => {
     if (!foodSearch || !categoryFilter) return;
 
@@ -154,13 +156,35 @@ const filterFoodItems = () => {
     const selectedCategory = categoryFilter.value;
 
     const filteredItems = foodItems.filter((item) => {
-        const matchesSearch = `${item.name} ${item.category} ${item.description}`.toLowerCase().includes(searchTerm);
-        const matchesCategory = selectedCategory === "all" || item.category === selectedCategory;
+        const matchesSearch =
+            `${item.name} ${item.category} ${item.description}`
+                .toLowerCase()
+                .includes(searchTerm);
+
+        const matchesCategory =
+            selectedCategory === "all" ||
+            item.category === selectedCategory;
+
         return matchesSearch && matchesCategory;
     });
 
-    renderFoodItems(filteredItems);
+    const sortedItems = [...filteredItems];
+
+    if (sortControl) {
+        if (sortControl.value === "low") {
+            sortedItems.sort((a, b) => a.price - b.price);
+        } else if (sortControl.value === "high") {
+            sortedItems.sort((a, b) => b.price - a.price);
+        } else if (sortControl.value === "name") {
+            sortedItems.sort((a, b) =>
+                a.name.localeCompare(b.name)
+            );
+        }
+    }
+
+    renderFoodItems(sortedItems);
 };
+
 
 const loadFoodItems = async () => {
     if (!menuGrid) return;
@@ -212,7 +236,9 @@ if (foodSearch) {
 if (categoryFilter) {
     categoryFilter.addEventListener("change", filterFoodItems);
 }
-
+if (sortControl) {
+    sortControl.addEventListener("change", filterFoodItems);
+}
 loadFoodItems();
 
 // Contact form: validate and show feedback inline (no alert and no fake server submission).
