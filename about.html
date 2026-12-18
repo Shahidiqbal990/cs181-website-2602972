@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn the story, values and opening hours of Food Corner.">
+    <title>Our Story | Food Corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="connection-status" id="connection-status" role="status" aria-live="polite"></div>
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Food Corner home"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Toggle navigation</span></button>
+            <ul class="nav-links" id="primary-links">
+                <li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">Our Story</a></li><li><a href="gallery.html">Menu</a></li><li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">🌙 <span>Dark mode</span></button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero"><div class="container page-hero-content"><p class="eyebrow">A good meal brings people together</p><h1>Our story is<br><span class="text-accent">made to be shared.</span></h1><p>We believe the best food is welcoming, full of flavour and made with a little extra care.</p></div></section>
+
+        <section class="story-section section-pad container" id="our-story" aria-labelledby="story-heading">
+            <div class="story-image"><img src="images/kitchen.svg" alt="Illustration of a cook preparing a fresh meal in a warm kitchen"></div>
+            <div class="story-copy"><p class="eyebrow">Who we are</p><h2 id="story-heading">A friendly corner for food lovers</h2><p>Food Corner is a student-created restaurant website concept built around a simple idea: good food should feel easy to enjoy. Our menu brings together familiar favourites, from crispy burgers and cheesy pizza to comforting biryani and refreshing drinks.</p><p>We care about clear information, welcoming service and helping every visitor find something they will enjoy.</p><a class="text-link" href="gallery.html">Explore the menu <span aria-hidden="true">→</span></a></div>
+        </section>
+
+        <section class="values-section section-pad" aria-labelledby="values-heading">
+            <div class="container"><div class="section-heading centered-heading"><p class="eyebrow">What matters to us</p><h2 id="values-heading">Our everyday values</h2></div>
+                <div class="values-grid">
+                    <article class="value-card"><span aria-hidden="true">🥕</span><h3>Keep it fresh</h3><p>Choose quality ingredients and treat them with care.</p></article>
+                    <article class="value-card"><span aria-hidden="true">🤝</span><h3>Be welcoming</h3><p>Make every guest feel comfortable and appreciated.</p></article>
+                    <article class="value-card"><span aria-hidden="true">✨</span><h3>Keep improving</h3><p>Listen, learn and make every visit a little better.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="hours-section section-pad container" aria-labelledby="hours-heading">
+            <div class="section-heading"><p class="eyebrow">Plan a visit</p><h2 id="hours-heading">Opening hours</h2><p>These sample hours are part of this student website demo.</p></div>
+            <div class="table-wrap"><table><caption>Food Corner sample weekly opening hours</caption><thead><tr><th scope="col">Day</th><th scope="col">Opening time</th><th scope="col">Closing time</th></tr></thead><tbody><tr><th scope="row">Monday – Thursday</th><td>11:00 AM</td><td>10:00 PM</td></tr><tr><th scope="row">Friday – Saturday</th><td>12:00 PM</td><td>11:00 PM</td></tr><tr><th scope="row">Sunday</th><td>12:00 PM</td><td>9:00 PM</td></tr></tbody></table></div>
+            <p class="small-note">For general food safety information, visit the <a href="https://www.who.int/health-topics/food-safety" target="_blank" rel="noopener noreferrer">World Health Organization food safety page</a>.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-content"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a><p>Fresh food, happy moments.</p><p class="copyright">© <span data-current-year>2026</span> Food Corner. Built with care.</p></div></footer>
+</body>
+</html>

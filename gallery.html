@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse the Food Corner menu, search for favourites and filter by category.">
+    <title>Menu | Food Corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="connection-status" id="connection-status" role="status" aria-live="polite"></div>
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Food Corner home"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Toggle navigation</span></button>
+            <ul class="nav-links" id="primary-links">
+                <li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="gallery.html" aria-current="page">Menu</a></li><li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">🌙 <span>Dark mode</span></button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero menu-hero"><div class="container page-hero-content"><p class="eyebrow">Made for your cravings</p><h1>Something tasty<br><span class="text-accent">is waiting.</span></h1><p>Search the menu or choose a category to find your next favourite.</p></div></section>
+        <section class="menu-section section-pad container" id="menu" aria-labelledby="menu-heading">
+            <div class="menu-heading-row"><div class="section-heading"><p class="eyebrow">The good stuff</p><h2 id="menu-heading">Explore our menu</h2></div><p class="menu-summary" id="menu-summary">Loading our menu…</p></div>
+            <div class="menu-controls">
+                <div class="search-control"><label for="food-search">Search food</label><input type="search" id="food-search" name="search" placeholder="Try burger, pizza, biryani…"></div>
+                <div class="filter-control"><label for="category-filter">Category</label><select id="category-filter" name="category"><option value="all">All categories</option></select></div>
+            </div>
+            <p class="menu-status" id="menu-status" role="status" aria-live="polite">Loading delicious food…</p>
+            <div class="food-grid" id="menu-grid" aria-live="polite"><p class="loading-message">Loading delicious food…</p></div>
+            <p class="menu-footnote">Prices are sample prices in Pakistani rupees (PKR) for this student project.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-content"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a><p>Fresh food, happy moments.</p><p class="copyright">© <span data-current-year>2026</span> Food Corner. Built with care.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Food Corner with a question, suggestion or message.">
+    <title>Contact | Food Corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="connection-status" id="connection-status" role="status" aria-live="polite"></div>
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Food Corner home"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links" data-menu-toggle><span class="menu-toggle-lines" aria-hidden="true"></span><span class="visually-hidden">Toggle navigation</span></button>
+            <ul class="nav-links" id="primary-links">
+                <li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="gallery.html">Menu</a></li><li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">🌙 <span>Dark mode</span></button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero contact-hero"><div class="container page-hero-content"><p class="eyebrow">We would love to hear from you</p><h1>Say hello.<br><span class="text-accent">We're listening.</span></h1><p>Have a question, idea or suggestion? Send a message using the form below.</p></div></section>
+        <section class="contact-section section-pad container" aria-labelledby="contact-heading">
+            <div class="contact-intro"><p class="eyebrow">Get in touch</p><h2 id="contact-heading">Let's start a conversation</h2><p>Fill in the form and check that your details are correct. This student project demonstrates front-end form validation; it does not send messages to a real inbox.</p><div class="contact-detail"><span aria-hidden="true">📍</span><span><strong>Food Corner</strong><small>Student website project</small></span></div><div class="contact-detail"><span aria-hidden="true">✉️</span><span><strong>Email demo</strong><small>Use the form to try the validation</small></span></div></div>
+            <form class="contact-form" id="contact-form" novalidate>
+                <div class="form-field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input type="text" id="full-name" name="name" autocomplete="name" minlength="2" maxlength="60" required placeholder="Your name"></div>
+                <div class="form-field"><label for="email-address">Email address <span aria-hidden="true">*</span></label><input type="email" id="email-address" name="email" autocomplete="email" required placeholder="name@example.com"></div>
+                <div class="form-field"><label for="phone-number">Phone number</label><input type="tel" id="phone-number" name="phone" autocomplete="tel" pattern="[0-9+() -]{7,20}" placeholder="Optional"></div>
+                <div class="form-field"><label for="message-topic">Message topic <span aria-hidden="true">*</span></label><select id="message-topic" name="topic" required><option value="">Choose a topic</option><option value="menu">Menu question</option><option value="feedback">Feedback</option><option value="other">Something else</option></select></div>
+                <div class="form-field form-field-full"><label for="message">Your message <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="5" minlength="15" maxlength="600" required placeholder="Write at least 15 characters..."></textarea></div>
+                <div class="form-field-full form-actions"><button class="button button-primary" type="submit">Check and send message <span aria-hidden="true">→</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></div>
+                <p class="form-hint form-field-full">Fields marked with * are required. Your message stays in this browser demo.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-content"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a><p>Fresh food, happy moments.</p><p class="copyright">© <span data-current-year>2026</span> Food Corner. Built with care.</p></div></footer>
+</body>
+</html>
