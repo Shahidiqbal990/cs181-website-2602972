@@ -5,7 +5,7 @@
         "category": "Burgers",
         "price": 450,
         "description": "A crunchy chicken fillet with fresh lettuce and our creamy house sauce.",
-        "image": "images/burger.svg",
+        "image": "images/burger.jpg",
         "featured": true
     },
     {
@@ -14,7 +14,7 @@
         "category": "Pizza",
         "price": 1200,
         "description": "A golden baked base topped with rich tomato sauce and melted cheese.",
-        "image": "images/pizza.svg",
+        "image": "images/pizza.jpg",
         "featured": true
     },
     {
@@ -23,7 +23,7 @@
         "category": "Rice",
         "price": 350,
         "description": "Fragrant basmati rice layered with warmly spiced chicken.",
-        "image": "images/biryani.svg",
+        "image": "images/biryani.jpg",
         "featured": false
     },
     {
@@ -32,7 +32,7 @@
         "category": "Sides",
         "price": 200,
         "description": "Golden potato fries with a light sprinkle of seasoning.",
-        "image": "images/fries.svg",
+        "image": "images/fries.jpg",
         "featured": false
     },
     {
@@ -41,7 +41,7 @@
         "category": "Wraps",
         "price": 300,
         "description": "Tender chicken, crunchy salad and garlic sauce in a warm wrap.",
-        "image": "images/shawarma.svg",
+        "image": "images/shawarma.jpg",
         "featured": true
     },
     {
@@ -50,7 +50,7 @@
         "category": "Drinks",
         "price": 250,
         "description": "A cool and creamy chocolate shake for a sweet little break.",
-        "image": "images/shake.svg",
+        "image": "images/shake.jpg",
         "featured": false
     }
 ]
