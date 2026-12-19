@@ -408,10 +408,9 @@ textarea {
 
 /* Homepage hero. */
 .hero {
-    display: grid;
-    align-items: center;
-    gap: 42px;
-    padding-block: 58px 70px;
+    grid-template-columns: 1.03fr 0.97fr;
+    gap: 45px;
+    padding-block: 45px 65px;
 }
 
 .hero-copy {
@@ -449,21 +448,24 @@ textarea {
 
 .hero-visual {
     position: relative;
-    max-width: 560px;
+    width: 100%;
+    max-width: 500px;
     margin-inline: auto;
 }
-
 .hero-image-wrap {
     overflow: hidden;
-    border: 10px solid var(--color-surface);
+    border: 9px solid var(--color-surface);
     border-radius: 45% 45% 26px 26px;
     background: #f6d8ae;
     box-shadow: var(--shadow-soft);
-    transform: rotate(2deg);
+    transform: rotate(1deg);
 }
-
 .hero-image-wrap img {
+    display: block;
     width: 100%;
+    height: 540px;
+    object-fit: cover;
+    object-position: center;
 }
 
 .floating-note {
@@ -1221,5 +1223,50 @@ body.dark .small-note a:visited {
     .contact-section {
         grid-template-columns: 0.8fr 1.2fr;
         gap: 70px;
+    }
+}
+@media (max-width: 599px) {
+    .hero-visual {
+        max-width: 390px;
+    }
+
+    .hero-image-wrap img {
+        height: 430px;
+    }
+
+    .floating-note {
+        left: 5px;
+    }
+
+    .hero-stamp {
+        right: 0;
+    }
+}
+/* Fix homepage hero desktop layout */
+@media (min-width: 768px) {
+    .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        align-items: center;
+        gap: 45px;
+        padding-block: 55px 70px;
+    }
+
+    .hero-copy {
+        max-width: 580px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 480px;
+        margin-inline: auto;
+    }
+
+    .hero-image-wrap img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: center;
     }
 }
