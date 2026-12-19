@@ -81,6 +81,7 @@ const categoryFilter = document.querySelector("#category-filter");
 const menuSummary = document.querySelector("#menu-summary");
 const menuStatus = document.querySelector("#menu-status")
 const sortControl = document.querySelector("#sort-control");
+const resetFilters = document.querySelector("#reset-filters");
 
 let foodItems = [];
 
@@ -238,6 +239,15 @@ if (categoryFilter) {
 }
 if (sortControl) {
     sortControl.addEventListener("change", filterFoodItems);
+}
+if (resetFilters) {
+    resetFilters.addEventListener("click", () => {
+        foodSearch.value = "";
+        categoryFilter.value = "all";
+        sortControl.value = "default";
+
+        filterFoodItems();
+    });
 }
 loadFoodItems();
 
