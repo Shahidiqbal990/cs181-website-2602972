@@ -259,10 +259,10 @@ if (priceRange) {
 }
 if (resetFilters) {
     resetFilters.addEventListener("click", () => {
-        foodSearch.value = "";
-        categoryFilter.value = "all";
-        sortControl.value = "default";
-        priceRange.value = "all";
+        if (foodSearch) foodSearch.value = "";
+        if (categoryFilter) categoryFilter.value = "all";
+        if (sortControl) sortControl.value = "default";
+        if (priceRange) priceRange.value = "all";
 
         filterFoodItems();
     });
