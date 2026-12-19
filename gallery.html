@@ -39,7 +39,20 @@
     </p>
 </div>
 
+<div class="menu-controls">
+    <div class="search-control">
+        <label for="food-search">Search food</label>
+        <input type="search" id="food-search"
+               name="search"
+               placeholder="Try burger, pizza, biryani…">
+    </div>
 
+    <div class="filter-control">
+        <label for="category-filter">Category</label>
+        <select id="category-filter" name="category">
+            <option value="all">All categories</option>
+        </select>
+    </div>
 
     <div class="filter-control">
         <label for="sort-control">Sort by price</label>
@@ -65,10 +78,6 @@
         Reset Filters
     </button>
 </div>
-                <div class="search-control"><label for="food-search">Search food</label><input type="search" id="food-search" name="search" placeholder="Try burger, pizza, biryani…"></div>
-                <div class="filter-control"><label for="category-filter">Category</label><select id="category-filter" name="category"><option value="all">All categories</option></select></div>
-            </div>
-            <p class="menu-status" id="menu-status" role="status" aria-live="polite">Loading delicious food…</p>
             <div class="food-grid" id="menu-grid" aria-live="polite"><p class="loading-message">Loading delicious food…</p></div>
             <p class="menu-footnote">Prices are sample prices in Pakistani rupees (PKR) for this student project.</p>
         </section>
