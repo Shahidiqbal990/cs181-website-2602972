@@ -81,6 +81,7 @@ const categoryFilter = document.querySelector("#category-filter");
 const menuSummary = document.querySelector("#menu-summary");
 const menuStatus = document.querySelector("#menu-status")
 const sortControl = document.querySelector("#sort-control");
+const priceRange = document.querySelector("#price-range");
 const resetFilters = document.querySelector("#reset-filters");
 
 let foodItems = [];
@@ -150,11 +151,13 @@ const renderFoodItems = (items) => {
 };
 
 
+
 const filterFoodItems = () => {
     if (!foodSearch || !categoryFilter) return;
 
     const searchTerm = foodSearch.value.toLowerCase().trim();
     const selectedCategory = categoryFilter.value;
+    const selectedPrice = priceRange ? priceRange.value : "all";
 
     const filteredItems = foodItems.filter((item) => {
         const matchesSearch =
@@ -166,7 +169,17 @@ const filterFoodItems = () => {
             selectedCategory === "all" ||
             item.category === selectedCategory;
 
-        return matchesSearch && matchesCategory;
+        let matchesPrice = true;
+
+        if (selectedPrice === "low") {
+            matchesPrice = item.price < 300;
+        } else if (selectedPrice === "medium") {
+            matchesPrice = item.price >= 300 && item.price <= 500;
+        } else if (selectedPrice === "high") {
+            matchesPrice = item.price > 500;
+        }
+
+        return matchesSearch && matchesCategory && matchesPrice;
     });
 
     const sortedItems = [...filteredItems];
@@ -185,6 +198,7 @@ const filterFoodItems = () => {
 
     renderFoodItems(sortedItems);
 };
+
 
 
 const loadFoodItems = async () => {
@@ -240,11 +254,15 @@ if (categoryFilter) {
 if (sortControl) {
     sortControl.addEventListener("change", filterFoodItems);
 }
+if (priceRange) {
+    priceRange.addEventListener("change", filterFoodItems);
+}
 if (resetFilters) {
     resetFilters.addEventListener("click", () => {
         foodSearch.value = "";
         categoryFilter.value = "all";
         sortControl.value = "default";
+        priceRange.value = "all";
 
         filterFoodItems();
     });
@@ -284,3 +302,4 @@ if (contactForm && formFeedback) {
         contactForm.reset();
     });
 }
+    
