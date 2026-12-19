@@ -69,3 +69,4 @@ An AI assistant was used to help scaffold and explain parts of the initial HTML,
 - Illustrations in `images/` are original SVG assets created for this student project.
 - Google Fonts: DM Sans and Playfair Display.
 - External food-safety reference: World Health Organization, [Food safety](https://www.who.int/health-topics/food-safety).
+Currently learning HTML, CSS and JavaScript.
