@@ -1529,3 +1529,229 @@ body.dark .menu-controls {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* =====================================
+   COMMIT 15 — HOMEPAGE PREMIUM UPDATE
+===================================== */
+
+/* Homepage hero layout */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 42px;
+    padding-top: 65px;
+    padding-bottom: 85px;
+}
+
+.hero-copy {
+    max-width: 590px;
+}
+
+.hero h1 {
+    font-size: clamp(3.5rem, 7vw, 5.8rem);
+    line-height: 1.04;
+}
+
+.hero-description {
+    max-width: 490px;
+    font-size: 1.08rem;
+    line-height: 1.85;
+}
+
+/* Hero food photography */
+.hero-visual {
+    max-width: 510px;
+    width: 100%;
+}
+
+.hero-image-wrap {
+    border: 8px solid var(--color-surface);
+    border-radius: 35px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transform: none;
+}
+
+.hero-image-wrap img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 400ms ease;
+}
+
+.hero-image-wrap:hover img {
+    transform: scale(1.045);
+}
+
+/* Promise cards */
+.promise-card {
+    transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.promise-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-soft);
+}
+
+/* Featured food panel */
+.favourites-panel {
+    padding: 15px 25px;
+    border-radius: 24px;
+}
+
+.favourite-item {
+    transition: background 200ms ease;
+    border-radius: 13px;
+    padding-inline: 10px;
+}
+
+.favourite-item:hover {
+    background: var(--color-soft);
+}
+
+/* Homepage CTA */
+.cta-section {
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+}
+
+.cta-section h2 {
+    line-height: 1.2;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .hero {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 55px;
+        padding-top: 75px;
+        padding-bottom: 100px;
+    }
+
+    .hero-image-wrap img {
+        height: 540px;
+    }
+}
+
+/* Small screens */
+@media (max-width: 599px) {
+    .hero {
+        padding-top: 45px;
+        padding-bottom: 65px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 13vw, 4rem);
+    }
+
+    .hero-image-wrap img {
+        height: 350px;
+    }
+
+    .hero-actions {
+        gap: 14px;
+    }
+
+    .cta-section {
+        padding: 28px 22px;
+    }
+}
+
+/* Favourite Menu - Food Image Cards */
+
+.favourites-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.favourite-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px;
+    background: var(--color-surface);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 20px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.favourite-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-soft);
+}
+
+.favourite-image {
+    width: 115px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+
+.favourite-info {
+    flex: 1;
+}
+
+.favourite-info h3 {
+    margin: 0 0 8px;
+}
+
+.favourite-info p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+.favourite-arrow {
+    font-size: 1.5rem;
+}
+
+@media (max-width: 480px) {
+    .favourite-image {
+        width: 85px;
+        height: 80px;
+    }
+}
+
+/* Promise Section Food Photography */
+
+.promise-card {
+    overflow: hidden;
+    padding: 0 0 24px;
+    border-radius: 22px;
+    text-align: center;
+    background: var(--color-surface);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.promise-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-soft);
+}
+
+.promise-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 22px;
+}
+
+.promise-card h3 {
+    padding: 0 15px;
+}
+
+.promise-card p {
+    padding: 0 20px;
+}
+
+@media (max-width: 600px) {
+    .promise-card img {
+        height: 190px;
+    }
+}

@@ -9,8 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <meta name="description" content="My CS181 website project by Shahid Iqbal.">
-    <script src="js/app.js" defer></script>
+      <script src="js/app.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -54,36 +53,90 @@
             </div>
         </section>
 
-        <section class="promise-section section-pad" aria-labelledby="promise-heading">
-            <div class="container">
-                <div class="section-heading centered-heading">
-                    <p class="eyebrow">A little more to love</p>
-                    <h2 id="promise-heading">The Food Corner promise</h2>
-                    <p>Good ingredients, friendly service and flavour worth coming back for.</p>
-                </div>
-                <div class="promise-grid">
-                    <article class="promise-card"><span class="promise-icon" aria-hidden="true">🌿</span><h3>Fresh ingredients</h3><p>We keep our menu full of familiar favourites made with care.</p></article>
-                    <article class="promise-card"><span class="promise-icon" aria-hidden="true">🍽️</span><h3>Made with care</h3><p>Every order is prepared with attention, from the first bite to the last.</p></article>
-                    <article class="promise-card"><span class="promise-icon" aria-hidden="true">💛</span><h3>Everyday value</h3><p>Enjoy satisfying meals and friendly prices without the fuss.</p></article>
-                </div>
-            </div>
-        </section>
+        
+<section class="promise-section section-pad" aria-labelledby="promise-heading">
+    <div class="container">
 
-        <section class="home-menu-section section-pad" aria-labelledby="home-menu-heading">
-            <div class="container feature-row">
-                <div class="section-heading">
-                    <p class="eyebrow">Your cravings, covered</p>
-                    <h2 id="home-menu-heading">A menu full of favourites</h2>
-                    <p>Craving a crispy burger, cheesy pizza or a refreshing shake? There is something tasty waiting for you.</p>
-                    <a class="button button-dark" href="gallery.html">See all menu items <span aria-hidden="true">→</span></a>
+        <div class="section-heading centered-heading">
+            <p class="eyebrow">A little more to love</p>
+            <h2 id="promise-heading">The Food Corner Promise</h2>
+            <p>Good ingredients, friendly service and flavour worth coming back for.</p>
+        </div>
+
+        <div class="promise-grid">
+
+            <article class="promise-card">
+                <img src="images/burger.jpg" alt="Fresh crispy burger">
+                <h3>Fresh Ingredients</h3>
+                <p>We keep our menu full of familiar favourites made with care.</p>
+            </article>
+
+            <article class="promise-card">
+                <img src="images/pizza.jpg" alt="Freshly baked cheese pizza">
+                <h3>Made With Care</h3>
+                <p>Every order is prepared with attention, from the first bite to the last.</p>
+            </article>
+
+            <article class="promise-card">
+                <img src="images/shake.jpg" alt="Delicious chocolate shake">
+                <h3>Everyday Value</h3>
+                <p>Enjoy satisfying meals and friendly prices without the fuss.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+       
+<section class="home-menu-section section-pad" aria-labelledby="home-menu-heading">
+    <div class="container feature-row">
+
+        <div class="section-heading">
+            <p class="eyebrow">Your cravings, covered</p>
+            <h2 id="home-menu-heading">A menu full of favourites</h2>
+            <p>
+                Craving a crispy burger, cheesy pizza or a refreshing shake?
+                There is something tasty waiting for you.
+            </p>
+            <a class="button button-dark" href="gallery.html">
+                See all menu items <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <div class="favourites-panel">
+
+            <a class="favourite-item" href="gallery.html">
+                <img class="favourite-image" src="images/burger.jpg" alt="Fresh crispy Zinger Burger">
+                <div class="favourite-info">
+                    <h3>Zinger Burger</h3>
+                    <p>Crispy, saucy and satisfying</p>
                 </div>
-                <div class="favourites-panel">
-                    <div class="favourite-item"><span class="favourite-emoji" aria-hidden="true">🍔</span><span><strong>Zinger Burger</strong><small>Crispy, saucy and satisfying</small></span><span class="favourite-arrow" aria-hidden="true">↗</span></div>
-                    <div class="favourite-item"><span class="favourite-emoji" aria-hidden="true">🍕</span><span><strong>Cheese Pizza</strong><small>Golden crust, cheesy centre</small></span><span class="favourite-arrow" aria-hidden="true">↗</span></div>
-                    <div class="favourite-item"><span class="favourite-emoji" aria-hidden="true">🥤</span><span><strong>Chocolate Shake</strong><small>Cool, creamy and delicious</small></span><span class="favourite-arrow" aria-hidden="true">↗</span></div>
+                <span class="favourite-arrow">↗</span>
+            </a>
+
+            <a class="favourite-item" href="gallery.html">
+                <img class="favourite-image" src="images/pizza.jpg" alt="Delicious Cheese Pizza">
+                <div class="favourite-info">
+                    <h3>Cheese Pizza</h3>
+                    <p>Golden crust, cheesy centre</p>
                 </div>
-            </div>
-        </section>
+                <span class="favourite-arrow">↗</span>
+            </a>
+
+            <a class="favourite-item" href="gallery.html">
+                <img class="favourite-image" src="images/shake.jpg" alt="Chocolate Shake">
+                <div class="favourite-info">
+                    <h3>Chocolate Shake</h3>
+                    <p>Cool, creamy and delicious</p>
+                </div>
+                <span class="favourite-arrow">↗</span>
+            </a>
+
+        </div>
+    </div>
+</section>
+
 
         <section class="cta-section container" aria-labelledby="cta-heading">
             <div><p class="eyebrow">Let's make it a delicious day</p><h2 id="cta-heading">Ready to find your new favourite?</h2></div>
