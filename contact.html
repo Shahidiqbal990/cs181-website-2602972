@@ -25,21 +25,160 @@
         </nav>
     </header>
 
-    <main id="main-content">
-        <section class="page-hero contact-hero"><div class="container page-hero-content"><p class="eyebrow">We would love to hear from you</p><h1>Say hello.<br><span class="text-accent">We're listening.</span></h1><p>Have a question, idea or suggestion? Send a message using the form below.</p></div></section>
-        <section class="contact-section section-pad container" aria-labelledby="contact-heading">
-            <div class="contact-intro"><p class="eyebrow">Get in touch</p><h2 id="contact-heading">Let's start a conversation</h2><p>Fill in the form and check that your details are correct. This student project demonstrates front-end form validation; it does not send messages to a real inbox.</p><div class="contact-detail"><span aria-hidden="true">📍</span><span><strong>Food Corner</strong><small>Student website project</small></span></div><div class="contact-detail"><span aria-hidden="true">✉️</span><span><strong>Email demo</strong><small>Use the form to try the validation</small></span></div></div>
-            <form class="contact-form" id="contact-form" novalidate>
-                <div class="form-field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input type="text" id="full-name" name="name" autocomplete="name" minlength="2" maxlength="60" required placeholder="Your name"></div>
-                <div class="form-field"><label for="email-address">Email address <span aria-hidden="true">*</span></label><input type="email" id="email-address" name="email" autocomplete="email" required placeholder="name@example.com"></div>
-                <div class="form-field"><label for="phone-number">Phone number</label><input type="tel" id="phone-number" name="phone" autocomplete="tel" pattern="[0-9+() -]{7,20}" placeholder="Optional"></div>
-                <div class="form-field"><label for="message-topic">Message topic <span aria-hidden="true">*</span></label><select id="message-topic" name="topic" required><option value="">Choose a topic</option><option value="menu">Menu question</option><option value="feedback">Feedback</option><option value="other">Something else</option></select></div>
-                <div class="form-field form-field-full"><label for="message">Your message <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="5" minlength="15" maxlength="600" required placeholder="Write at least 15 characters..."></textarea></div>
-                <div class="form-field-full form-actions"><button class="button button-primary" type="submit">Check and send message <span aria-hidden="true">→</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></div>
-                <p class="form-hint form-field-full">Fields marked with * are required. Your message stays in this browser demo.</p>
-            </form>
-        </section>
-    </main>
+<main id="main-content">
+
+    <section class="contact-hero">
+        <div class="container contact-hero-layout">
+
+            <div class="contact-hero-copy">
+                <p class="eyebrow">A little conversation goes a long way</p>
+
+                <h1>
+                    Good food.
+                    <br>
+                    <span class="text-accent">Good people.</span>
+                    <br>
+                    Great conversations.
+                </h1>
+
+                <p>
+                    Have something to tell us? Whether it is a question,
+                    a suggestion or just some love for good food,
+                    our door is always open.
+                </p>
+
+                <a href="#contact-form" class="button button-primary">
+                    Get in touch <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+            <div class="contact-hero-visual">
+                <img src="images/pizza.jpg"
+                     alt="Freshly prepared delicious pizza">
+
+                <div class="contact-image-label">
+                    <span>Made with care</span>
+                    <strong>Food brings us together.</strong>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-section section-pad container">
+
+        <div class="contact-intro">
+
+            <p class="eyebrow">FOOD CORNER · LET'S CONNECT</p>
+
+            <h2>Share your feedback.</h2>
+
+            <p class="contact-description">
+                Every suggestion matters. Tell us what you love,
+                what you would like to see on our menu, or simply
+                share your favourite food moments with us.
+            </p>
+
+            <div class="contact-photo-strip">
+
+                <figure>
+                    <img src="images/burger.jpg"
+                         alt="Fresh and crispy chicken burger">
+                    <figcaption>Fresh favourites</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/biryani.jpg"
+                         alt="Delicious chicken biryani">
+                    <figcaption>Made to enjoy</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/shawarma.jpg"
+                         alt="Fresh chicken shawarma">
+                    <figcaption>Full of flavour</figcaption>
+                </figure>
+
+            </div>
+
+            <div class="contact-mini-note">
+                <span aria-hidden="true">✦</span>
+                <div>
+                    <strong>Your voice matters.</strong>
+                    <p>
+                        Help us make this student restaurant website
+                        experience even better.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+
+            <div class="form-heading">
+                <p class="eyebrow">WRITE TO US</p>
+                <h3>Send a message</h3>
+                <p>We would love to know what you think.</p>
+            </div>
+
+            <div class="form-field">
+                <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                <input type="text" id="full-name" name="name"
+                       autocomplete="name" minlength="2" maxlength="60"
+                       required placeholder="Enter your name">
+            </div>
+
+            <div class="form-field">
+                <label for="email-address">Email address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email-address" name="email"
+                       autocomplete="email" required
+                       placeholder="name@example.com">
+            </div>
+
+            <div class="form-field">
+                <label for="phone-number">Phone number</label>
+                <input type="tel" id="phone-number" name="phone"
+                       autocomplete="tel" pattern="[0-9+() -]{7,20}"
+                       placeholder="Optional">
+            </div>
+
+            <div class="form-field">
+                <label for="message-topic">Message topic <span aria-hidden="true">*</span></label>
+                <select id="message-topic" name="topic" required>
+                    <option value="">Select a topic</option>
+                    <option value="menu">Menu question</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Something else</option>
+                </select>
+            </div>
+
+            <div class="form-field form-field-full">
+                <label for="message">Your message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5"
+                          minlength="15" maxlength="600" required
+                          placeholder="Write your message here..."></textarea>
+            </div>
+
+            <div class="form-field-full form-actions">
+                <button class="button button-primary" type="submit">
+                    Submit message <span aria-hidden="true">→</span>
+                </button>
+
+                <p class="form-feedback" id="form-feedback"
+                   role="status" aria-live="polite"></p>
+            </div>
+
+            <p class="form-hint form-field-full">
+                * Required fields. This is a front-end demo;
+                messages are not sent to a real inbox.
+            </p>
+
+        </form>
+
+    </section>
+
+</main>
 
     <footer class="site-footer"><div class="container footer-content"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">FC</span><span>Food<span class="brand-accent">Corner</span></span></a><p>Fresh food, happy moments.</p><p class="copyright">© <span data-current-year>2026</span> Food Corner. Built with care.</p></div></footer>
 </body>
